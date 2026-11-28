@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-saascity-ai-robots"
+version = "1.0.0"
+description = "Lightweight Django views and helpers for AI-crawler robots.txt and llms.txt launch readiness."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "SaaSCity", email = "support@saascity.io"}]
+keywords = ["django", "seo", "robots.txt", "llms.txt", "ai-crawlers", "saas-launch"]
+classifiers = [
+    "Framework :: Django",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://saascity.io"
+Documentation = "https://saascity.io/free-tools/robots-txt-generator"
+Repository = "https://github.com/nyyhao/django-saascity-ai-robots"
